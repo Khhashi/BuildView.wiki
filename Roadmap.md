@@ -1,60 +1,61 @@
 # Roadmap
 
-This roadmap describes proposed work. NEXFORM is currently at the planning stage; none of these product phases are implemented yet. Scope and order may change as technical validation progresses.
+NEXFORM is still in planning. This page shows the work we may do. None of these features are built yet. The plan may change after we test the technology.
 
-## Phase 1 — Project foundation
+## Phase 1 — Set up the project
 
-- Set up the web application, linting, tests and continuous integration.
-- Build the application shell and useful empty states.
-- Select an appropriately licensed IFC sample model and document its source.
+- Set up the web app and automatic code checks.
+- Build the main page, project menu and empty screens.
+- Choose a sample IFC model that is free to use and record its source.
 
-**Exit goal:** The application runs locally and automated checks pass.
+**Goal:** The app runs on a developer's computer and the checks pass.
 
-## Phase 2 — BIM model viewer
+## Phase 2 — Build the model viewer
 
-- Load and display an IFC model.
-- Add orbit, zoom, object selection and property inspection.
-- Add floor and discipline filters.
+- Open and show an IFC model.
+- Let users rotate, zoom and select objects.
+- Show object details and add filters for floors and building systems.
 
-**Exit goal:** A user can inspect and navigate a sample building model.
+**Goal:** Users can explore a sample building model.
 
-## Phase 3 — Model analysis
+## Phase 3 — Check models
 
-- Parse IFC files and normalize units and coordinates.
-- Add broad-phase screening and precise geometric checks with configurable tolerances.
-- Compare revisions and identify added, removed and modified elements.
-- Validate results against known sample cases.
+- Read IFC files and align their units and coordinates.
+- First find areas that may have a clash, then check them more closely.
+- Let users compare model versions and see what was added, removed or changed.
+- Check results against sample models with known answers.
 
-**Exit goal:** Findings are reproducible and traceable to model objects.
+**Goal:** Users can repeat each check and see which model objects it concerns.
 
-## Phase 4 — Coordination workspace
+## Phase 4 — Add team tools
 
-- Add project access controls, model storage and version history.
-- Track findings as issues with priority, comments and status.
-- Link findings to objects in the viewer.
+- Add project access rules, model storage and version history.
+- Let teams track findings with a status, priority and comments.
+- Link each finding to objects in the viewer.
 
-**Exit goal:** Project members can review findings across sessions.
+**Goal:** Teams can review and track findings over time.
 
-## Phase 5 — AI assistant
+## Phase 5 — Add AI help
 
-- Connect AI to validated analysis tools.
-- Explain findings using structured evidence and draft reports with object references.
-- Test permissions, untrusted input and unsupported claims.
-- Keep engineering recommendations subject to qualified human review.
+- Let AI use the checked model results.
+- Let AI explain findings and draft reports with links to the affected objects.
+- Test access rules and check that AI does not make claims without evidence.
+- Require a qualified professional to check engineering advice.
 
-**Exit goal:** AI output can be traced to verified model data and does not silently change models.
+**Goal:** AI explanations link back to model data and cannot change models on their own.
 
-## Phase 6 — MVP release
+## Phase 6 — Prepare the first release
 
-- Validate the complete upload-to-report workflow.
-- Test access controls, upload limits and isolation between projects.
-- Measure performance on representative models.
-- Deploy a demo using licensed sample data and document limitations.
+- Test the full process, from upload to report.
+- Check project access, upload limits and data separation.
+- Test with realistic building models.
+- Launch a demo using a model that is free to use.
+- Publish setup steps and known limits.
 
-**Exit goal:** A working demo is available with known limits clearly described.
+**Goal:** A working demo is available and its limits are clear.
 
-## Out of scope for the first release
+## Not planned for the first release
 
-Automated engineering approval, autonomous model editing and proprietary CAD integrations are outside the initial MVP.
+The first release will not approve engineering work, edit models by itself or connect to paid CAD systems.
 
-See the [full roadmap](https://github.com/Khhashi/nexform/blob/main/docs/ROADMAP.md) and track implementation work in GitHub Issues.
+See the [full roadmap](https://github.com/Khhashi/nexform/blob/main/docs/ROADMAP.md). Use GitHub Issues to track work.
