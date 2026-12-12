@@ -1,38 +1,38 @@
 # Architecture
 
-This is a proposed architecture, not an implemented application design. The repository currently contains planning documents only.
+This is a plan for how NEXFORM could be built. The app has not been built yet.
 
-## Planned components
+## Planned parts
 
-| Component | Responsibility |
+| Part | What it does |
 |---|---|
-| Web workspace | Model viewing, project navigation and coordination issues |
-| IFC viewer | Inspect geometry, floors, disciplines and object properties |
-| Geometry engine | Parse IFC, normalize units and coordinates, detect clashes and compare revisions |
-| API | Project access, model versions, analysis jobs and findings |
-| Storage | Authorized model files, metadata and issue history |
-| AI assistant | Explain verified findings and draft reports with source references |
+| Website | Shows models, projects and team issues |
+| IFC viewer | Lets users explore model shapes, floors, building systems and object details |
+| Model checker | Reads IFC files, matches units and positions, finds clashes and compares versions |
+| API | Manages project access, model versions, checks and findings |
+| File storage | Keeps model files and project history safe |
+| AI helper | Explains checked findings and helps draft reports with links to the model |
 
-## Proposed flow
+## How it could work
 
-1. A project member uploads an authorized model version.
-2. The analysis service parses the IFC and records units and coordinate transforms.
-3. Deterministic checks find candidate conflicts using configured tolerances.
-4. Findings keep references to the source model and affected objects.
-5. Reviewers inspect each result in the 3D viewer and track it as a coordination issue.
-6. AI may explain structured findings, but does not approve engineering decisions or modify the model.
+1. A team member uploads a model they are allowed to use.
+2. The model checker reads it and matches its units and position.
+3. Fixed geometry checks look for possible clashes using clear tolerance settings.
+4. Each finding links to the model version and objects involved.
+5. A team member reviews the finding in the 3D viewer and tracks it as an issue.
+6. AI may explain the checked result, but it cannot approve engineering work or change the model.
 
-## Design principles
+## Main rules
 
-- Prefer open IFC standards and preserve stable model identifiers.
-- Separate deterministic geometry checks from AI interpretation and presentation.
-- Use broad-phase screening before precise intersection checks.
-- Make tolerances and assumptions explicit so results can be reproduced.
-- Isolate project data and treat uploaded files as untrusted input.
-- Require qualified human review for engineering findings and recommendations.
+- Use the open IFC format and keep each model object's ID when possible.
+- Keep geometry checks separate from AI and the user interface.
+- First scan for possible clashes, then check them more closely.
+- Show the settings used so a check can be repeated.
+- Keep each project's files separate. Treat uploaded files as untrusted.
+- Ask a qualified professional to review engineering findings and advice.
 
-## Implementation order
+## Build order
 
-The proposed sequence is foundation and sample data, model inspection, geometry checks and revision comparison, issue tracking and storage, then AI-assisted explanations and secure deployment.
+First set up the website and sample model. Then add model viewing, geometry checks, version comparison, issue tracking, storage and AI explanations.
 
-See the [full architecture document](https://github.com/Khhashi/nexform/blob/main/docs/ARCHITECTURE.md) for the system diagram and technical decisions. See [[Engineering review|Engineering-review]] for the human-review requirement.
+See the [full architecture plan](https://github.com/Khhashi/nexform/blob/main/docs/ARCHITECTURE.md) and [[Engineering review|Engineering-review]].
