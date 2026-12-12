@@ -1,35 +1,35 @@
 # NEXFORM
 
-Welcome to the NEXFORM project wiki. NEXFORM is a planned BIM coordination platform for construction teams. It aims to make it easier to inspect IFC building models, find design conflicts and review model changes before construction.
+NEXFORM is a planned tool for construction teams. It aims to help people view 3D building models, find possible design clashes and review model changes before construction.
 
-> **Planning stage:** The repository currently contains project documentation and branding. The application has not been implemented yet; planned capabilities below are not available features.
+> **Planning stage:** This repository has documents and branding only. The app is not built yet. Everything described here is a plan.
 
 ## Start here
 
-- [[Roadmap|Roadmap]] – proposed phases and MVP goals
-- [[Architecture|Architecture]] – planned system components and design principles
-- [[Engineering review|Engineering-review]] – how to treat analysis results and AI suggestions
-- [[Development guide|Development-guide]] – how to follow the project and contribute
+- [[Roadmap|Roadmap]] – see the planned work
+- [[Architecture|Architecture]] – see the planned parts of the system
+- [[Engineering review|Engineering-review]] – learn how people should check results and AI suggestions
+- [[Development guide|Development-guide]] – learn how to follow the work and contribute
 
-## Planned MVP
+## First release goals
 
-1. Open and inspect an appropriately licensed IFC sample model.
-2. Navigate floors, disciplines and model objects.
-3. Run deterministic geometric checks and compare model revisions.
-4. Track findings as coordination issues.
-5. Add AI-assisted explanations that refer to verified analysis results.
+1. Open and inspect an IFC building model that is licensed for use.
+2. Browse floors, building systems and model objects.
+3. Check for clashes and compare model versions.
+4. Track findings as team issues.
+5. Let AI explain checked findings, with links to the model data.
 
 ## Project documents
 
-- [Development roadmap](https://github.com/Khhashi/nexform/blob/main/docs/ROADMAP.md)
+- [Roadmap](https://github.com/Khhashi/nexform/blob/main/docs/ROADMAP.md)
 - [Architecture](https://github.com/Khhashi/nexform/blob/main/docs/ARCHITECTURE.md)
-- [Testing strategy](https://github.com/Khhashi/nexform/blob/main/docs/TESTING.md)
-- [Deployment plan](https://github.com/Khhashi/nexform/blob/main/docs/DEPLOYMENT.md)
+- [Testing](https://github.com/Khhashi/nexform/blob/main/docs/TESTING.md)
+- [Deployment](https://github.com/Khhashi/nexform/blob/main/docs/DEPLOYMENT.md)
 - [Contributing](https://github.com/Khhashi/nexform/blob/main/CONTRIBUTING.md)
-- [Security policy](https://github.com/Khhashi/nexform/blob/main/SECURITY.md)
+- [Security](https://github.com/Khhashi/nexform/blob/main/SECURITY.md)
 
-## Scope
+## What is outside the first release?
 
-The first release focuses on IFC inspection and coordination. Automated engineering approval, autonomous model editing and proprietary CAD integrations are outside the initial MVP.
+The first release will not approve engineering work, edit models on its own or connect to paid CAD systems.
 
-All findings need to remain traceable to model objects and source data. See [[Engineering review|Engineering-review]] for the review principle.
+Every finding should link to the model objects and data it came from. See [[Engineering review|Engineering-review]] for how results should be checked.
