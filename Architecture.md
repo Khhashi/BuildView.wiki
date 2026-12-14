@@ -1,6 +1,6 @@
 # Architecture
 
-This is a plan for how NEXFORM could be built. The app has not been built yet.
+This is a plan for how BuildView could be built. The app has not been built yet.
 
 ## Planned parts
 
@@ -35,4 +35,4 @@ This is a plan for how NEXFORM could be built. The app has not been built yet.
 
 First set up the website and sample model. Then add model viewing, geometry checks, version comparison, issue tracking, storage and AI explanations.
 
-See the [full architecture plan](https://github.com/Khhashi/nexform/blob/main/docs/ARCHITECTURE.md) and [[Engineering review|Engineering-review]].
+See the [full architecture plan](https://github.com/Khhashi/BuildView/blob/main/docs/ARCHITECTURE.md) and [[Engineering review|Engineering-review]].
