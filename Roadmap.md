@@ -1,6 +1,6 @@
 # Roadmap
 
-NEXFORM is still in planning. This page shows the work we may do. None of these features are built yet. The plan may change after we test the technology.
+BuildView is still in planning. This page shows the work we may do. None of these features are built yet. The plan may change after we test the technology.
 
 ## Phase 1 — Set up the project
 
@@ -58,4 +58,4 @@ NEXFORM is still in planning. This page shows the work we may do. None of these 
 
 The first release will not approve engineering work, edit models by itself or connect to paid CAD systems.
 
-See the [full roadmap](https://github.com/Khhashi/nexform/blob/main/docs/ROADMAP.md). Use GitHub Issues to track work.
+See the [full roadmap](https://github.com/Khhashi/BuildView/blob/main/docs/ROADMAP.md). Every task is a GitHub issue on the [Scrum board](https://github.com/users/Khhashi/projects/21).
