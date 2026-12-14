@@ -1,6 +1,6 @@
 # Engineering review
 
-NEXFORM is a coordination tool. It is not a system for approving engineering work. A computer or AI result is never final approval.
+BuildView is a coordination tool. It is not a system for approving engineering work. A computer or AI result is never final approval.
 
 > **All engineering findings and AI-generated recommendations must be independently verified by qualified engineering professionals before they are used to make project or construction decisions.**
 
@@ -25,6 +25,6 @@ AI may help explain checked findings and draft reports. It can misunderstand a m
 
 ## Current status
 
-NEXFORM is still in planning. There is no working model viewer, clash checker or AI assistant yet. This page describes the rules we plan to follow; it does not describe controls in a working product.
+BuildView is still in planning. There is no working model viewer, clash checker or AI assistant yet. This page describes the rules we plan to follow; it does not describe controls in a working product.
 
-See [[Architecture|Architecture]] and the [project roadmap](https://github.com/Khhashi/nexform/blob/main/docs/ROADMAP.md).
+See [[Architecture|Architecture]] and the [project roadmap](https://github.com/Khhashi/BuildView/blob/main/docs/ROADMAP.md).
