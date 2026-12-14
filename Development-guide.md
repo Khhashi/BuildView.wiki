@@ -11,7 +11,7 @@ BuildView currently has documents and branding, but no app code. There are no lo
 ## Open a pull request
 
 1. Fork the repository and make a branch.
-2. Keep each change focused on one issue when possible.
+2. Keep each pull request focused on one issue, with about 150–200 lines of code. If an issue needs more, split it into smaller sub-issues first.
 3. Explain what changed and why. Update related documents.
 4. Add tests when app code exists. Run the checks that apply.
 5. Ask for review when the checks pass.
